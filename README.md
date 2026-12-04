@@ -1,32 +1,12 @@
-# Andrea Di Vincenzo
+### Andrea Di Vincenzo — Data Science | Data Analytics
 
-I’m a master’s student in Data Science at Sapienza University of Rome with a background in Computer Engineering. I use Python and R for data analysis, statistical modeling, and machine learning, with particular interests in Bayesian statistics and deep learning. I focus on building reproducible workflows, evaluating models rigorously, and communicating results and their limitations clearly. I’m looking for an early-career role in data science or applied machine learning where I can put these skills to work on practical problems.
+MSc Data Science student at Sapienza University of Rome, with a BSc in Computer and Automation Engineering, on an Erasmus+ exchange at FH Salzburg. I apply Python and R to statistical modelling, machine learning, data preparation and model evaluation, and SQL and MongoDB to database design. I am looking for internships or junior roles in Data Science and Analytics, in Salzburg from February 2027.
 
-## Education
+**Selected projects**
+- [Breast Cancer Classification (CBIS-DDSM)](https://github.com/Mezziu8/breast-cancer-classification-cbis-ddsm) — team project: prepared the structured metadata (missing values, categorical encoding, binary target) with a teammate; the team explored convolutional neural networks, transfer learning and boosting.
+- [Bayesian Hierarchical Modelling of U.S. Real Estate Prices](https://github.com/andreadv2000/bayesian-us-real-estate-hierarchical-modeling) — R/JAGS hierarchical model that cut held-out RMSE by 44% versus pooled regression, with 95.4% empirical coverage of its 95% predictive intervals.
+- [SQL & MongoDB Database Design](https://github.com/andreadv2000/anxiety-database-design) — co-developed a six-table MySQL schema and three MongoDB document models; CI checks that all models return equivalent results for 17 analytical questions.
 
-- **Sapienza University of Rome, Italy** — Bachelor’s degree in Computer Engineering (Ingegneria Informatica).
-- **Sapienza University of Rome, Italy** — MSc in Data Science, in progress.
-- **Salzburg University of Applied Sciences, Austria** — Erasmus exchange, 2026–2027. Selected coursework includes Mathematics and Modelling, Deep Learning for Image Analysis, Language Technologies and Applications, Reinforcement Learning for Intelligent Agents, and Big Data and Cloud Computing.
+**Stack:** Python, R, SQL, MongoDB, JAGS, JavaScript, Docker, GitHub Actions, machine learning, Bayesian statistics
 
-## Selected projects
-
-### Bayesian Hierarchical Modeling of U.S. Real Estate Listing Prices
-
-Compared three Bayesian regression models in R and JAGS, from a pooled baseline to a hierarchical model with state and ZIP-code effects and varying residual variance. All three models used the same train/test split.
-
-On the held-out set, the final model reduced RMSE from 0.762 to 0.424 on the standardized log-price scale, a 44% reduction relative to the pooled baseline. Its 95% posterior predictive intervals achieved 95.4% empirical coverage.
-
-### Mammography Mass Classification with CBIS-DDSM
-
-Academic project for Fundamentals of Data Science at Sapienza. The project explored benign versus malignant mass classification using mammography images. It compared CNN architectures, including DenseNet121 and EfficientNet-B4, with boosting approaches, and used saliency maps to inspect which image regions influenced predictions.
-
-## Technical skills
-
-- **Programming and tools** — Python, R, PyTorch, scikit-learn, JAGS, Git, Jupyter
-- **Statistical modeling** — Bayesian hierarchical regression, MCMC, posterior predictive checks, uncertainty quantification
-- **Applied machine learning** — Image preprocessing, CNNs, boosting, model comparison and evaluation
-
-## Contact
-
-- **LinkedIn** — [LinkedIn profile URL to be added]
-- **Email** — [andrea.dv0012@gmail.com](mailto:andrea.dv0012@gmail.com)
+**Contact:** [LinkedIn](https://www.linkedin.com/in/andrea-di-vincenzo-8419b9227/) · [andrea.dv0012@gmail.com](mailto:andrea.dv0012@gmail.com)
